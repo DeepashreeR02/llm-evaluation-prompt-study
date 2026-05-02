@@ -1,0 +1,7 @@
+datasets
+pandas
+tqdm
+matplotlib
+seaborn
+openai
+python-dotenv
